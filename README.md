@@ -1,4 +1,4 @@
-<a href="https://srhud.github.io/Portfolio/"><img src="https://raw.githubusercontent.com/SrHud/Portfolio/main/assets/capa.svg" alt="Hudson Abrantes — Ideias que ganham forma." width="100%"></a>
+<a href="https://srhud.github.io/Portfolio/"><img src="https://raw.githubusercontent.com/SrHud/Portfolio/main/assets/capa.svg" alt="Hudson Abrantes — Aplicações web, automação e 3D." width="100%"></a>
 
 # Olá, sou Hudson Abrantes.
 
