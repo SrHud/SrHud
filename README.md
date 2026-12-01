@@ -6,7 +6,7 @@ Desenvolvo interfaces em **React**, APIs em **Python e Flask** e automações em
 
 **[Conheça os projetos e suas decisões de engenharia](https://srhud.github.io/Portfolio/)**
 
-[Resumo técnico em uma página](https://srhud.github.io/Portfolio/resumo.html) · [Demonstrações interativas](https://srhud.github.io/Portfolio/demonstracoes.html)
+[Resumo técnico dos cinco projetos](https://srhud.github.io/Portfolio/resumo.html) · [Demonstrações interativas](https://srhud.github.io/Portfolio/demonstracoes.html)
 
 - **[Studio](https://srhud.github.io/Portfolio/#studio)** captura ambientes 3D com <img src="https://raw.githubusercontent.com/SrHud/Portfolio/main/assets/tech/react-three-fiber.svg" width="18" height="18" alt="">&nbsp;React Three Fiber e <img src="https://raw.githubusercontent.com/SrHud/Portfolio/main/assets/tech/threejs.svg" width="18" height="18" alt="">&nbsp;Three.js. Seedream 5 Pro edita a imagem, Kling 2.5 Turbo Pro anima as cenas aprovadas e Stable Audio gera a trilha opcional.
 - **[Specta](https://srhud.github.io/Portfolio/#specta)** permite ao arquiteto especificar materiais por ambiente e criar renders no Studio para o cliente visualizar o projeto. A aplicação usa <img src="https://raw.githubusercontent.com/SrHud/Portfolio/main/assets/tech/nextjs.svg" width="18" height="18" alt="">&nbsp;Next.js, <img src="https://raw.githubusercontent.com/SrHud/Portfolio/main/assets/tech/drizzle.svg" width="18" height="18" alt="">&nbsp;Drizzle ORM e <img src="https://raw.githubusercontent.com/SrHud/Portfolio/main/assets/tech/postgresql.svg" width="18" height="18" alt="">&nbsp;PostgreSQL e preserva os preços de cada orçamento emitido.
