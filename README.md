@@ -2,11 +2,11 @@
 
 # Olá, sou Hudson Abrantes.
 
-Desenvolvo produtos digitais para empresas. Meus projetos incluem ferramentas para apresentar espaços em 3D, organizar escolhas de materiais e automatizar tarefas que começam em uma conversa no WhatsApp.
+Desenvolvo aplicações web em **TypeScript e React** e automações em **JavaScript e Node.js**. Nos projetos abaixo, mostro como funcionam a renderização 3D no navegador, o histórico de dados comerciais e o processamento de documentos com IA.
 
-**[Conheça meu portfólio](https://srhud.github.io/Portfolio/)**
+**[Conheça os projetos e suas decisões de engenharia](https://srhud.github.io/Portfolio/)**
 
-- [Studio](https://srhud.github.io/Portfolio/#studio) — do modelo 3D às imagens de apresentação.
-- [Specta](https://srhud.github.io/Portfolio/#specta) — do catálogo de materiais ao orçamento por ambiente.
-- [ForFlip Agents](https://srhud.github.io/Portfolio/#agents) — da nota recebida no WhatsApp aos itens organizados em planilha.
-- [ForFlip Website](https://srhud.github.io/Portfolio/#forflip-website) — busca de apartamentos no Rio e acompanhamento de projetos imobiliários.
+- **[Studio](https://srhud.github.io/Portfolio/#studio)** usa React Three Fiber e Three.js para explorar ambientes no navegador e reproduzir o enquadramento de uma captura.
+- **[Specta](https://srhud.github.io/Portfolio/#specta)** combina Next.js, Drizzle ORM e PostgreSQL para acompanhar escolhas de materiais e comparar versões de orçamento a preços históricos.
+- **[ForFlip Agents](https://srhud.github.io/Portfolio/#agents)** usa Express, Cloud Vision, Gemini e SQLite para transformar notas recebidas pelo WhatsApp em registros de planilha e reconhecer reenvios.
+- **[ForFlip Website](https://srhud.github.io/Portfolio/#forflip-website)** combina React, Vite, TanStack Query e Supabase em uma busca de imóveis compartilhável e no acompanhamento de obras por link.
